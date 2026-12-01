@@ -9,6 +9,11 @@
 /assets/js/*
   Cache-Control: public, max-age=86400
 
+# 라이선스 원문은 검색 색인에서 뺌 (GPL 전문이라 구글이 '중복 페이지'로 분류함). /source/ 페이지가 대신 색인됨.
+/LICENSE.txt
+  X-Robots-Tag: noindex
+
 /*
+  Strict-Transport-Security: max-age=31536000
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
